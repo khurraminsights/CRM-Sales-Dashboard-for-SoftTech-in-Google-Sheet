@@ -1,4 +1,12 @@
-# CRM Sales Dashboard for SoftTech
+# SoftTech · CRM sales pipeline
+
+This Google Sheets project follows hardware sales opportunities through the pipeline. Use the PDF to inspect the pivot summary. Keep pending deal value separate from closed revenue when evaluating performance.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [CRM SalesDashboard - Pivot Table .pdf](./CRM%20SalesDashboard%20-%20Pivot%20Table%20.pdf)
 
 I recently built a dynamic Google Sheets dashboard to help track sales opportunities for SoftTech, a computer hardware company. 
 
