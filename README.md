@@ -1,32 +1,35 @@
-# SoftTech · CRM sales pipeline
+# SoftTech | CRM Sales Pipeline Dashboard
 
-This Google Sheets project follows hardware sales opportunities through the pipeline. Use the PDF to inspect the pivot summary. Keep pending deal value separate from closed revenue when evaluating performance.
+**Google Sheets · Pivot Tables · Interactive reporting · Sales opportunity analysis**
 
-[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+An independent CRM reporting practice case featuring a computer hardware sales scenario. The dashboard is designed to summarize quarterly opportunities, track win/loss performance and compare activity across agents and sales management filters.
 
-## Project files
+![CRM dashboard preview](https://github.com/user-attachments/assets/51ce7cb1-bf9d-4aed-b599-754e88832998)
 
-- [CRM SalesDashboard - Pivot Table .pdf](./CRM%20SalesDashboard%20-%20Pivot%20Table%20.pdf)
+## Deliverable
 
-I recently built a dynamic Google Sheets dashboard to help track sales opportunities for SoftTech, a computer hardware company. 
+- [Download the pivot-table report (PDF)](./CRM%20SalesDashboard%20-%20Pivot%20Table%20.pdf)
 
-This dashboard was designed to solve the issue of limited data visibility outside their platform and to provide sales managers with an easy-to-use tool to monitor quarterly performance.
+The repository contains a static PDF export and dashboard preview rather than the editable Google Sheets workbook or underlying CRM export.
 
-🔍 Key Objectives: 
+## Business questions
 
-1️⃣ Prepare data for analysis: Ensuring clean and structured data for meaningful insights. 
-2️⃣ Explore data with pivot tables: Unlocking hidden trends with pivot tables to analyze key metrics. 
-3️⃣ Build a dynamic dashboard: Bringing it all together with actionable visuals for better decision-making.
+- How many opportunities were recorded in the selected quarter?
+- How do won and lost opportunities compare?
+- Which agents recorded won opportunities?
+- How can regional office and manager filters support focused pipeline review?
 
-📊 Dashboard Highlights:
+## Analytical approach
 
-Opportunities chart for Q4 2017
-Win/Loss percentage breakdown in the quarter
-Sales opportunities won by agents in the recent quarter
-Interactive slicers for regional offices and managers
+Prepare structured opportunity data; group by quarter and status using pivot tables; create a win/loss breakdown and agent-level summaries; present results with dashboard charts and slicers.
 
-This dashboard empowers sales managers to stay on top of their game with real-time insights! 💡
+## Metric definitions and validation
 
-Looking forward to more opportunities like this! Check out the dashboard below.
+Keep open/pending opportunities separate from closed decisions. Define win rate as won deals divided by won plus lost deals when assessing closed opportunities; clarify the denominator before comparison. Distinguish opportunity count, deal value and realized revenue. Check that counts reconcile within each selected quarter and that slicers apply consistently.
 
-![CRM Dahboard in GoogleSheet](https://github.com/user-attachments/assets/51ce7cb1-bf9d-4aed-b599-754e88832998)
+The PDF represents a saved snapshot. It does not establish live CRM refresh, actual company operations or business impact. An editable workbook and source export would be needed to reproduce formulas, verify results and test interactive controls.
+
+This project demonstrates a spreadsheet-first reporting workflow suitable for sales and MIS review.
+
+---
+**Khurram Naveed** · [Portfolio](https://khurraminsights.github.io/Portfolio-/) · [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/) · [GitHub](https://github.com/khurraminsights)
